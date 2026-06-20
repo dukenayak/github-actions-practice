@@ -1,0 +1,20 @@
+# Workflow
+# Should have name
+name: Hello
+
+on:
+  workflow_dispatch:
+
+# Jobs
+# Should be inside the workflow
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest  #  Fixed: indented under job name
+
+    # Steps
+    # Should be inside the job
+    steps:
+      # Actions
+      # Should be inside the Steps
+      - name: Say hello to everyone  #  Fixed: space after dash, proper indent
+        run: echo "Hello Dosto"
